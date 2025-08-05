@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voice Agent</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">
+                <span class="icon">🎤</span> Voice Agent
+            </h1>
+            <p class="subtitle">Day 1 of 30 Days Challenge</p>
+
+            <div class="features">
+                <h2>✨ Features Built So Far:</h2>
+                <ul>
+                    <li><span class="checkmark">✔️</span> FastAPI backend serving static files</li>
+                    <li><span class="checkmark">✔️</span> Clean and responsive HTML/CSS UI</li>
+                    <li><span class="checkmark">✔️</span> Functional button with JS interaction</li>
+                    <li><span class="checkmark">✔️</span> Ready for voice capture next!</li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button id="voice-button" class="btn btn-primary" onclick="voiceAgent.testVoiceButton()">
+                    🎙️ Test Voice Button
+                </button>
+                <button id="backend-status-button" class="btn btn-primary" onclick="voiceAgent.checkBackendStatus()">
+                    🔍 Check Backend Status
+                </button>
+            </div>
+
+            <div class="system-status">
+                <h3>📊 System Status</h3>
+                <div class="status-row">
+                    <span>Backend Connection:</span>
+                    <span id="backend-status" class="status-indicator"></span>
+                </div>
+                <p id="status-message" class="status-message">
+                    Click "Check Backend Status" to test API connection
+                </p>
+            </div>
+
+            <div id="loading" class="loading" style="display:none;">Loading...</div>
+        </div>
+    </div>
+</body>
+</html>
